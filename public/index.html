@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <title>LaptopHub - Premium Laptops for Work & Play</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="LaptopHub offers curated laptops, monitors and accessories for professionals, creators and gamers with fast delivery and expert support." />
+  <meta name="keywords" content="laptop, ultrabook, creator laptop, gaming laptop, business laptop, RTX, MacBook alternative, developer laptop" />
+
+  <!-- Canonical & Open Graph -->
+  <link rel="canonical" href="https://laptophub.example.com/" />
+  <meta property="og:title" content="LaptopHub - Premium Laptops for Work & Play" />
+  <meta property="og:description" content="Curated laptops, monitors and accessories with fast delivery and expert advice." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://laptophub.example.com/" />
+  <meta property="og:image" content="https://laptophub.example.com/img/og-image.jpg" />
+
+  <!-- Simple structured data (Organization + one Product example) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LaptopHub",
+    "url": "https://laptophub.example.com/",
+    "logo": "https://laptophub.example.com/img/logo.png",
+    "sameAs": [
+      "https://www.instagram.com/laptophub",
+      "https://www.linkedin.com/company/laptophub"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "DevStation 14",
+    "description": "AMD Ryzen 7 · 32GB RAM · 1TB NVMe · 2K display, ideal for developers and heavy multitasking.",
+    "brand": "LaptopHub",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "1299",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+
+  <!-- Google font -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">
+        <span class="logo__icon">⚡</span>
+        <span class="logo__text">LaptopHub</span>
+      </div>
+
+      <!-- Theme Toggle Button -->
+      <button class="theme-toggle" aria-label="Toggle theme">
+        🌙
+      </button>
+
+      <!-- Cart toggle button -->
+      <button class="cart-toggle" aria-label="Open cart">
+        🛒 <span class="cart-toggle__count">0</span>
+      </button>
+
+      <button class="menu-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#why">Why us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero section section--dark" id="top">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">New · 2025 collection</span>
+        <h1>Find the laptop that actually fits your work.</h1>
+        <p>
+          From lightweight ultrabooks to powerful workstations, LaptopHub curates the best laptops
+          for developers, designers, gamers and businesses — with honest advice and fast delivery.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#featured" class="btn">View featured deals</a>
+          <a href="#categories" class="btn btn--outline">Browse by category</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <strong>2,000+</strong>
+            <span>Laptops in stock</span>
+          </div>
+          <div class="stat">
+            <strong>4.9/5</strong>
+            <span>Average rating</span>
+          </div>
+          <div class="stat">
+            <strong>24h</strong>
+            <span>Shipping on most orders</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__image">
+        <div class="hero-card">
+          <div class="hero-card__thumb">
+            <img src="img/۱.jpg" alt="Creator Pro 15 inch laptop on a desk" loading="lazy" />
+          </div>
+          <div class="hero-card__body">
+            <h3>Creator Pro 15”</h3>
+            <p>Intel® i7 · 16GB RAM · 1TB SSD · RTX 4060</p>
+            <div class="hero-card__price-row">
+              <span class="hero-card__price">$1499</span>
+              <span class="hero-card__tag">Editor’s pick</span>
+            </div>
+            <button class="btn btn--small">Quick view</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand strip -->
+  <section class="brand-strip">
+    <div class="container brand-strip__inner">
+      <span class="brand-strip__label">We work with</span>
+      <div class="brand-strip__logos">
+        <span>Lenovo</span>
+        <span>Dell</span>
+        <span>HP</span>
+        <span>ASUS</span>
+        <span>Acer</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section" id="categories">
+    <div class="container">
+      <h2 class="section__title">Shop by category</h2>
+      <p class="section__subtitle">
+        Whether you’re coding, editing, gaming or running a business — we’ve got a category for you.
+      </p>
+
+      <div class="grid grid--4">
+        <article class="card category-card">
+          <h3>Ultrabooks</h3>
+          <p>Lightweight, all-day battery laptops perfect for students and travelers.</p>
+          <span class="chip">Starting at $699</span>
+        </article>
+
+        <article class="card category-card">
+          <h3>Business laptops</h3>
+          <p>Reliable machines with strong security for teams and remote work.</p>
+          <span class="chip">Pro support</span>
+        </article>
+
+        <article class="card category-card">
+          <h3>Creator series</h3>
+          <p>High-performance laptops for designers, video editors and 3D artists.</p>
+          <span class="chip">RTX graphics</span>
+        </article>
+
+        <article class="card category-card">
+          <h3>Gaming rigs</h3>
+          <p>High refresh displays, fast GPUs and optimized cooling for serious play.</p>
+          <span class="chip">144Hz+ displays</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section section--dark" id="featured">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-header__text">
+          <h2 class="section__title">Featured laptops</h2>
+          <p class="section__subtitle">
+            Hand-picked deals with balanced specs, great thermals and honest pricing.
+          </p>
+        </div>
+
+        <div class="product-filters">
+          <input
+            type="search"
+            id="productSearch"
+            class="product-filters__search"
+            placeholder="Search laptops (e.g. RTX, 32GB, i7)..."
+          />
+          <select id="productRoleFilter" class="product-filters__select">
+            <option value="">All types</option>
+            <option value="dev">Developers</option>
+            <option value="office">Office / study</option>
+            <option value="creator">Creators</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- اینجا کارت‌ها داینامیک با جاوااسکریپت رندر می‌شوند -->
+      <div class="grid grid--3" id="featuredProducts"></div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section" id="why">
+    <div class="container">
+      <h2 class="section__title">Why buy from LaptopHub?</h2>
+      <p class="section__subtitle">
+        We’re not just a catalog. We help you choose the right machine and support you after purchase.
+      </p>
+
+      <div class="grid grid--3">
+        <article class="card info-card">
+          <h3>Expert recommendations</h3>
+          <p>
+            Tell us how you work and we’ll shortlist 3–5 laptops that truly fit your needs and budget.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <h3>Local warranty & support</h3>
+          <p>
+            All devices come with official warranty and our own support team for setup and questions.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <h3>Fast, safe delivery</h3>
+          <p>
+            Carefully packaged orders, insured shipping and same-day dispatch on most laptops.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section section--dark" id="reviews">
+    <div class="container">
+      <h2 class="section__title">What our customers say</h2>
+      <p class="section__subtitle">Real feedback from professionals and teams.</p>
+
+      <div class="grid grid--3">
+        <article class="card testimonial-card">
+          <p>
+            “I told them I’m a frontend dev working in React and they suggested three options with explanations.
+            The one I picked has been perfect so far.”
+          </p>
+          <span class="testimonial-card__name">Alex · Frontend Developer</span>
+        </article>
+
+        <article class="card testimonial-card">
+          <p>
+            “We equipped our small design studio with 6 laptops from LaptopHub. Their after-sales support has been excellent.”
+          </p>
+          <span class="testimonial-card__name">Mia · Creative Director</span>
+        </article>
+
+        <article class="card testimonial-card">
+          <p>
+            “I was about to overspend on a gaming laptop. They guided me to a cheaper option that still runs everything I need.”
+          </p>
+          <span class="testimonial-card__name">Sam · Content Creator</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <h2 class="section__title">Frequently asked questions</h2>
+      <p class="section__subtitle">
+        Answers to common questions about shipping, warranty and configuration.
+      </p>
+
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Do you ship across the country?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Yes, we ship to all major cities and most regional areas. Shipping options and exact delivery times are
+              shown at checkout based on your location.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Can I upgrade RAM or storage later?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Many models support RAM and storage upgrades. Our team can guide you and even pre-configure your laptop
+              before shipping.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>What payment methods do you accept?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              We accept major credit cards, bank transfers and corporate invoices for business customers.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question">
+            <span>Do you offer support after purchase?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Absolutely. We help with initial setup, updates and basic troubleshooting, and can connect you with
+              official service centers if needed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <h2 class="section__title">Tell us what you need</h2>
+      <p class="section__subtitle">
+        Share how you work and we’ll send you 2–3 laptop recommendations within one business day.
+      </p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+        </div>
+        <select name="usage" required>
+          <option value="">I mainly need a laptop for…</option>
+          <option value="dev">Software development</option>
+          <option value="design">Design / video editing</option>
+          <option value="office">Office / business use</option>
+          <option value="study">Study / casual use</option>
+          <option value="gaming">Gaming</option>
+        </select>
+        <textarea name="message" id="contactMessage" rows="4" placeholder="Tell us about your budget and needs..." required></textarea>
+        <button type="submit" class="btn">Get recommendations</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2025 LaptopHub. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#top">Back to top</a>
+        <a href="#">Privacy & Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product quick view modal -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal__overlay"></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true">
+      <button class="modal__close" aria-label="Close">
+        ×
+      </button>
+
+      <div class="modal__header">
+        <h3 class="modal__title">Laptop name</h3>
+        <span class="modal__tagline">Tagline</span>
+      </div>
+
+      <div class="modal__body">
+        <p class="modal__specs">Specs go here...</p>
+        <p class="modal__notes">Extra notes go here...</p>
+      </div>
+
+      <div class="modal__footer">
+        <span class="modal__price">$0</span>
+        <button class="btn btn--small modal__contact-btn" type="button">
+          Contact about this laptop
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini cart drawer -->
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <h3>Cart</h3>
+      <button class="cart-drawer__close" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-drawer__body">
+      <p class="cart-drawer__empty">Your cart is empty.</p>
+      <ul class="cart-drawer__items"></ul>
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div>
+        <span class="cart-drawer__total-label">Total:</span>
+        <span class="cart-drawer__total">$0</span>
+      </div>
+      <button class="btn btn--small cart-drawer__checkout" type="button">
+        Checkout
+      </button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

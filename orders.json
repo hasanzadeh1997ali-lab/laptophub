@@ -1,0 +1,86 @@
+[
+  {
+    "orderId": "LH-1765465767705",
+    "total": 1299,
+    "items": [
+      {
+        "id": "devstation-14",
+        "name": "DevStation 14”",
+        "price": 1299,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T15:09:27.705Z"
+  },
+  {
+    "orderId": "LH-1765465831016",
+    "total": 799,
+    "items": [
+      {
+        "id": "everyday-15",
+        "name": "Everyday 15”",
+        "price": 799,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T15:10:31.016Z"
+  },
+  {
+    "orderId": "LH-1765479423526",
+    "total": 1299,
+    "items": [
+      {
+        "id": "devstation-14",
+        "name": "DevStation 14”",
+        "price": 1299,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T18:57:03.527Z"
+  },
+  {
+    "orderId": "LH-1765479892316",
+    "total": 1299,
+    "items": [
+      {
+        "id": "devstation-14",
+        "name": "DevStation 14”",
+        "price": 1299,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T19:04:52.316Z"
+  },
+  {
+    "orderId": "LH-1765480416261",
+    "total": 2098,
+    "items": [
+      {
+        "id": "devstation-14",
+        "name": "DevStation 14”",
+        "price": 1299,
+        "qty": 1
+      },
+      {
+        "id": "everyday-15",
+        "name": "Everyday 15”",
+        "price": 799,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T19:13:36.261Z"
+  },
+  {
+    "orderId": "LH-1765482462555",
+    "total": 1899,
+    "items": [
+      {
+        "id": "studiobook-16",
+        "name": "StudioBook 16”",
+        "price": 1899,
+        "qty": 1
+      }
+    ],
+    "createdAt": "2025-12-11T19:47:42.555Z"
+  }
+]

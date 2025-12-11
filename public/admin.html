@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LaptopHub – Orders</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .admin-page {
+      padding: 2rem 0;
+    }
+    .admin-page h1 {
+      margin-bottom: 1rem;
+    }
+    .orders-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+    .orders-table th,
+    .orders-table td {
+      border: 1px solid rgba(148,163,184,0.4);
+      padding: 0.5rem 0.75rem;
+      vertical-align: top;
+    }
+    .orders-table th {
+      background: rgba(15,23,42,0.7);
+      text-align: left;
+    }
+    body.light .orders-table th {
+      background: #e5e7eb;
+    }
+    .orders-table__items {
+      font-size: 0.85rem;
+      color: #cbd5f5;
+    }
+    body.light .orders-table__items {
+      color: #475569;
+    }
+    .chip-status {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.6);
+      font-size: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">
+        <span class="logo__icon">💻</span>
+        <span>LaptopHub Admin</span>
+      </div>
+      <nav class="nav">
+        <a href="/">← Back to store</a>
+      </nav>
+    </div>
+  </header>
+
+    <main class="admin-page">
+      <div class="container">
+        <h1>Orders</h1>
+        <p>All orders placed through the mini cart.</p>
+
+        <div id="ordersStatus">Loading orders…</div>
+        <table class="orders-table" id="ordersTable" style="display:none;">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Created at</th>
+              <th>Items</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </main>
+
+    <script>
+      async function loadOrders() {
+        const statusEl = document.getElementById('ordersStatus');
+        const table = document.getElementById('ordersTable');
+        const tbody = table.querySelector('tbody');
+
+        try {
+          const res = await fetch('/api/orders');
+          if (!res.ok) {
+            throw new Error('Failed to fetch orders');
+          }
+          const orders = await res.json();
+
+          if (!orders.length) {
+            statusEl.textContent = 'No orders yet.';
+            return;
+          }
+
+          statusEl.style.display = 'none';
+          table.style.display = 'table';
+
+          orders.forEach(order => {
+            const tr = document.createElement('tr');
+
+            const itemsList = order.items
+              .map(item => `${item.name} × ${item.qty ?? 1} ($${item.price})`)
+              .join('<br />');
+
+            tr.innerHTML = `
+              <td>${order.orderId}</td>
+              <td>${order.createdAt || ''}</td>
+              <td class="orders-table__items">${itemsList}</td>
+              <td>$${order.total}</td>
+            `;
+
+            tbody.appendChild(tr);
+          });
+        } catch (err) {
+          console.error(err);
+          statusEl.textContent = 'Could not load orders.';
+        }
+      }
+
+      loadOrders();
+    </script>
+</body>
+</html>
